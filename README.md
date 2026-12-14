@@ -1,5 +1,7 @@
 # DeepSeek Harness 增强桌面版（DSH 增强版）安装指南与排障手册
 
+> **🔥 2026-12-14 最新同步：已无缝接入 `DeepSeek-V4.1-Flash-1214`** — DeepSeek 今日发布的新版 Flash（仅 API 可用、未开源权重，1M 上下文 / 384K 输出 / 并行工具调用显著提速 / OSWorld V2.1 达 83.3）已在 DSH 增强桌面版默认主力模型中自动生效，**老用户无需更新客户端、零涨价，新设备免配 API Key 开箱送 30 点直接体验！**
+
 [![Version](https://img.shields.io/badge/DSH_增强版-v2.0-2563eb?style=flat-square)](https://deepseekharness.work/zh/?ref=github-guide)
 [![Windows](https://img.shields.io/badge/Windows-10%2F11_x64_(0.55MB_在线安装器)-0ea5e9?style=flat-square)](https://deepseekharness.work/zh/windows-install/?ref=github-guide)
 [![macOS](https://img.shields.io/badge/macOS-Apple_Silicon_已签名-10b981?style=flat-square)](https://deepseekharness.work/zh/?ref=github-guide)
